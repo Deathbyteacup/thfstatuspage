@@ -8,12 +8,12 @@
     "uptime": "99.41%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.59%",
+    "uptimeMonth": "98.87%",
     "uptimeYear": "97.75%",
     "time": 615,
-    "timeDay": 533,
+    "timeDay": 549,
     "timeWeek": 514,
-    "timeMonth": 587,
+    "timeMonth": 588,
     "timeYear": 604,
     "dailyMinutesDown": {
       "2026-03-28": 30,
@@ -99,20 +99,20 @@
     "url": "https://www.stackstatus.com",
     "icon": "https://cp.thehostingfolks.com/assets/images/icons/dc_location/dc_location-usa.svg",
     "slug": "us-datacentre",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "90.84%",
-    "uptimeWeek": "98.69%",
-    "uptimeMonth": "99.70%",
-    "uptimeYear": "99.92%",
+    "status": "up",
+    "uptime": "99.96%",
+    "uptimeDay": "63.23%",
+    "uptimeWeek": "94.75%",
+    "uptimeMonth": "98.79%",
+    "uptimeYear": "99.84%",
     "time": 576,
-    "timeDay": 507,
-    "timeWeek": 482,
-    "timeMonth": 476,
+    "timeDay": 498,
+    "timeWeek": 488,
+    "timeMonth": 478,
     "timeYear": 554,
     "dailyMinutesDown": {
       "2026-06-23": 313,
-      "2026-12-05": 132
+      "2026-12-05": 529
     }
   }
 ]
