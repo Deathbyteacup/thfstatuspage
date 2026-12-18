@@ -6,12 +6,12 @@
     "slug": "uk-datacentre",
     "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "92.46%",
-    "uptimeMonth": "97.13%",
-    "uptimeYear": "97.63%",
+    "uptimeDay": "94.84%",
+    "uptimeWeek": "91.72%",
+    "uptimeMonth": "96.96%",
+    "uptimeYear": "97.61%",
     "time": 602,
-    "timeDay": 372,
+    "timeDay": 330,
     "timeWeek": 432,
     "timeMonth": 549,
     "timeYear": 601,
@@ -93,7 +93,7 @@
       "2026-12-11": 98,
       "2026-12-13": 586,
       "2026-12-12": 76,
-      "2026-12-18": 0
+      "2026-12-18": 74
     }
   },
   {
@@ -108,7 +108,7 @@
     "uptimeMonth": "98.79%",
     "uptimeYear": "99.84%",
     "time": 572,
-    "timeDay": 414,
+    "timeDay": 385,
     "timeWeek": 429,
     "timeMonth": 464,
     "timeYear": 548,
