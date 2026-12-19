@@ -4,16 +4,16 @@
     "url": "http://www.thehostingfolks.org",
     "icon": "https://cp.thehostingfolks.com/assets/images/icons/dc_location/dc_location-uk.svg",
     "slug": "uk-datacentre",
-    "status": "down",
-    "uptime": "99.36%",
-    "uptimeDay": "83.08%",
-    "uptimeWeek": "88.15%",
-    "uptimeMonth": "95.92%",
-    "uptimeYear": "97.54%",
-    "time": 602,
-    "timeDay": 416,
-    "timeWeek": 418,
-    "timeMonth": 541,
+    "status": "up",
+    "uptime": "99.34%",
+    "uptimeDay": "63.46%",
+    "uptimeWeek": "84.60%",
+    "uptimeMonth": "95.10%",
+    "uptimeYear": "97.47%",
+    "time": 601,
+    "timeDay": 412,
+    "timeWeek": 415,
+    "timeMonth": 539,
     "timeYear": 600,
     "dailyMinutesDown": {
       "2026-04-05": 24,
@@ -93,7 +93,7 @@
       "2026-12-13": 586,
       "2026-12-12": 76,
       "2026-12-18": 415,
-      "2026-12-19": 118
+      "2026-12-19": 476
     }
   },
   {
